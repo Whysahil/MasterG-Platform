@@ -1,0 +1,32 @@
+{
+  "name": "masterg-platform",
+  "version": "1.0.0",
+  "description": "A lightweight, multilingual AI-powered educational platform.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "education",
+    "ai",
+    "offline",
+    "react",
+    "jee",
+    "neet"
+  ],
+  "author": "Sahil",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}

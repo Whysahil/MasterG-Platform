@@ -1,0 +1,7 @@
+{
+  "name": "MasterG  Platform",
+  "description": "A lightweight, multilingual AI-powered educational platform generating curriculum-aligned content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
