@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 # MasterG-Platform
-=======
+======
 
 ## 🚀 Features
 
@@ -12,6 +12,34 @@
 - **Icons**: Lucide React
 This project uses ES Modules directly in the browser. No complex build step is required.
 
+🛠️ Tech Stack
+Frontend
+
+React + TypeScript
+
+Vite
+
+Tailwind CSS
+
+React Router
+
+Mobile
+
+React Native (Expo)
+
+Storage (Offline)
+
+IndexedDB (Web)
+
+SQLite (Mobile)
+
+AI (Optional / Local)
+
+Local LLM (offline)
+
+AI-generated notes & questions
+
+ 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Whysahil/MasterG-Platform.git
@@ -50,7 +78,7 @@ This project uses ES Modules directly in the browser. No complex build step is r
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
+🙌 Author
 
-Distributed under the MIT License.
->>>>>>> 2d90def (Initial commit: add all project files)
+Sahil Kumar
+💻 Developer | 📚 Ed-Tech Builder
